@@ -1,0 +1,17 @@
+Drop photos here as .jpg with these names (any you skip keep a coloured stand-in). Song: song.mp3
+
+m01 Jan Candlelit Beatles · m02 Feb Valentine's · m03 Mar Montornès · m04 Apr 10 morning
+m05a May 10 red sofa · m05b May 10 bouquet · m06 Jun 24 home · m07 Jul Bassano del Grappa
+m08 Aug Sant Boi de Lluçanès · m09 Sep picking up Nala · m10 Oct Treponti · m11 Nov 1 · m12 Dec 2
+concert-beatles · concert-onerepublic · concert-skinshape
+host-bbq (Jul 19 roof) · host-dinner (Aug 30) · host-thanksgiving (Nov 28)
+museum-guggenheim · museum-mnac
+town-1 Bilbao · town-2 San Sebastián · town-3 Burano · town-4 San Diego · town-5 Malibu
+food-1 Bronzo · food-2 Achaar · food-3 Maldita Barra · food-4 Pirobo
+together-1..5 (any photos of the two of you)
+location-home · location-bilbao
+first (Jan 1 00:02) · jan17 · funniest (May 17 San Sebastián selfie) · sleeping (Nov 8)
+nala-first (Sep 27) · nala-1..4
+relive (road to Bassano, Jul 10)
+home-1 Oct 1 · home-2 Oct 3 · home-3 Nov 14 · home-4 Nov 18
+song-cover (square, optional)
