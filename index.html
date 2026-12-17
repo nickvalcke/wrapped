@@ -507,6 +507,45 @@ ol.slp li .flg,ol.slp li .clp{margin-left:auto;flex:none;display:block}
 .co.apple{width:30%}.co.banana{width:40%}.co.mug{width:28%}.co.bread{width:40%;right:2%}
 .tape{position:absolute;width:62px;height:18px;background:#f3ead2cc;box-shadow:0 1px 2px #0002;z-index:2;pointer-events:none;clip-path:polygon(3% 0,97% 6%,100% 50%,96% 100%,2% 94%,0 50%)}
 .tape.t1{left:15%;top:10%;rotate:-28deg}.tape.t2{right:12%;top:14%;rotate:18deg}.tape.t3{right:20%;bottom:33%;rotate:-12deg}
+/* build-up before a result: the title alone, a line draws, then the reveal */
+.tzo{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:0 13cqw;text-align:center;pointer-events:none;color:var(--tzc,currentColor)}
+.tzk{font-family:Erode,Georgia,serif;font-size:32px;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+.tzk span{display:inline-block;opacity:0;translate:0 14px;animation:tzw .6s cubic-bezier(.2,.7,.2,1) forwards}
+.tzl{width:46cqw;height:2px;border-radius:2px;background:currentColor;opacity:.75;scale:0 1;animation:tzl 1.5s cubic-bezier(.55,0,.35,1) forwards}
+.tzo.go{animation:tzo .45s cubic-bezier(.5,0,.6,1) forwards}
+.pane.tz>:not(.tzo){opacity:0}
+.pane.tz>:not(.tzo),.pane.tz>:not(.tzo) *{animation-play-state:paused!important}
+.pane.tzr>:not(.tzo){transition:opacity .45s ease}
+@keyframes tzw{to{opacity:1;translate:0 0}}
+@keyframes tzl{to{scale:1 1}}
+@keyframes tzo{to{opacity:0;scale:.92;filter:blur(3px)}}
+/* kilometres flown: Granola-style collage (halftone cut-out, hand-drawn path, punched paper) */
+.pane.pg:has(.grfc){background:#e9e2d3;color:#221a1e}
+.grf{position:absolute;inset:0;pointer-events:none;z-index:1}
+.grs{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:2}
+.grp{fill:none;stroke:var(--a);stroke-width:2.6;stroke-linecap:round}
+.grpl path{stroke:#221a1e;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.grk path{fill:none;stroke:#221a1e;stroke-width:1.8;stroke-linecap:round}
+.grc{position:absolute;left:50%;top:12.5%;width:70cqw;translate:-50% 0;rotate:-3.5deg;filter:drop-shadow(0 8px 10px #2a1d2433) drop-shadow(0 1px 1px #2a1d2440)}
+.grc img{display:block;width:100%}
+.grc i{position:absolute;width:30%;height:22px;background:#e9dfc9cc;box-shadow:0 1px 2px #0002;clip-path:polygon(0 8%,6% 0,14% 10%,22% 0,100% 0,96% 50%,100% 100%,90% 92%,80% 100%,0 100%,4% 50%)}
+.grc i:nth-of-type(1){top:-8px;left:-6%;rotate:-28deg}.grc i:nth-of-type(2){bottom:-6px;right:-7%;rotate:-24deg}
+.card.grfc{justify-content:flex-end;padding:0 24px 12cqh;gap:12px;z-index:3}
+.card.grfc .k{color:#221a1e;opacity:.85;font-family:Inter,sans-serif;font-size:16px;font-weight:500}
+.grt{position:relative;background:#fffdf8;padding:18px 26px 14px;rotate:1.5deg;box-shadow:0 6px 12px -4px #2a1d2440;
+ -webkit-mask:radial-gradient(circle 4px at 8px 10px,#0000 95%,#000) 0 0/16px 100% repeat-x;mask:radial-gradient(circle 4px at 8px 10px,#0000 95%,#000) 0 0/16px 100% repeat-x}
+.card.grfc .big{color:#221a1e;font-size:70px;line-height:1;margin:6px 0 0}.card.grfc .big small{font-size:.38em}
+.card.grfc .s{color:#221a1e;background:none;rotate:0deg;padding:0;max-width:15em;font-size:17px}
+.card.grfc em{color:#221a1e;font-style:normal;background:linear-gradient(transparent 55%,color-mix(in srgb,var(--a) 45%,transparent) 55% 92%,transparent 92%);text-decoration:none;padding:0 2px}
+@media(prefers-reduced-motion:no-preference){
+ .grp{animation:grd 1.6s .2s cubic-bezier(.5,0,.3,1) both}
+ .grpl{animation:grpl .5s 1.6s cubic-bezier(.2,.9,.3,1.4) both}
+ .grk{animation:grk .4s 1.9s both}
+ @keyframes grk{from{opacity:0}}
+ .grc{animation:grc .8s cubic-bezier(.2,.8,.3,1.2) both}
+ @keyframes grd{from{stroke-dasharray:1 1;stroke-dashoffset:1}to{stroke-dasharray:1 1;stroke-dashoffset:0}}
+ @keyframes grpl{from{opacity:0;scale:.3}}
+ @keyframes grc{from{opacity:0;translate:-50% 30px;rotate:-12deg}}}
 </style>
 </head>
 <body>
@@ -705,7 +744,7 @@ function card(c,n){
   if(v===3)return `${art||sw}<div class="card ctr fr"><div class="stw"><div class="tk v3"><div class="in"><div class="k">${c.k}</div>${big}${sv}</div>${pm}</div></div></div>`;
   return `${art||dc}<div class="card ctr fr"><div class="stw"><div class="tk v0"><div class="pic">${big}</div><div class="k">${c.k}</div>${sv}</div></div></div>`;}
  case 'menu':return `<div class="card ctr fr"><div class="stw"><div class="tk mn"><div class="mh"><span>${c.k}</span><b>${c.v}</b></div><ol>${c.items.map(r=>`<li><span>${r[0]}<small>${r[1]}</small></span><b>${r[2]}</b></li>`).join('')}</ol></div></div></div>`;
- case 'fly':return `<div class="kb" aria-hidden="true"><svg viewBox="-180 -180 360 360"><circle class="sun" cx="118" cy="-128" r="20"/><g class="cl"><rect x="-150" y="-118" width="58" height="18" rx="9"/><rect x="-134" y="-130" width="30" height="22" rx="11"/></g><g class="cl c2"><rect x="92" y="96" width="52" height="16" rx="8"/><rect x="104" y="86" width="26" height="20" rx="10"/></g><circle class="ea" r="86"/><path class="ld" d="M-58 -50c20-14 46-8 52 8s-10 22-4 36-14 22-28 12-34-18-30-34 0-16 10-22zM22 18c16-6 36 2 40 18s-10 30-26 28-30-8-28-24 4-18 14-22zM30 -66c14-2 28 6 28 16s-14 10-22 6-16-20-6-22z"/><circle class="orb" r="124" pathLength="300"/><g class="pw"><g transform="translate(124 0) rotate(90)"><path class="pl2" d="M0 -15 4 -4 16 2 16 6 4 4 3 12 7 15 7 17 0 16 -7 17 -7 15 -3 12 -4 4 -16 6 -16 2 -4 -4Z"/></g></g></svg></div><div class="card ctr flyc kbc"><div class="k">${c.k}</div><div class="big long">${c.v}<small> km</small></div><div class="s">${c.s}</div></div>`;
+ case 'fly':return `<div class="grf" aria-hidden="true"><svg class="grs" viewBox="0 0 360 780" preserveAspectRatio="xMidYMid slice"><path class="grp" pathLength="1" d="M-14 462 C40 444 30 380 34 330 C38 268 14 214 40 160 C62 114 118 112 116 146 C114 176 72 170 82 132 C94 86 150 56 208 58 C252 60 278 76 296 92"/><g class="grpl" transform="translate(304 96) rotate(28) scale(1.35)"><path d="M-26 -14 L22 0 L-26 14 L-16 0 Z" fill="#fff"/><path d="M-26 -14 L22 0 L-16 0 Z M-16 0 L-20 10" fill="#f4efe4"/><path d="M-26 -14 L22 0 L-26 14 L-16 0 Z M22 0 L-16 0 M-16 0 L-21 9" fill="none"/></g><g class="grk"><path d="M318 150v18M309 159h18"/><path d="M28 100v12M22 106h12"/></g></svg><div class="grc"><img src="photos/fly-cut.png" alt=""><i></i><i></i></div></div><div class="card ctr flyc grfc"><div class="k">${c.k}</div><div class="grt"><div class="big long">${c.v}<small> km</small></div></div><div class="s">${c.s}</div></div>`;
  case 'list':{const hd=c.h?`<div class="k">${c.k}</div><div class="h">${c.h}</div>`:`<div class="h">${c.k}</div>`;
   if(/made up/.test(c.k))return `<div class="card lst">${hd}${li(c.items)}</div>`;
   if(/cinema/.test(c.k))return `<div class="card lst">${hd}<div class="claps">${c.items.map((r,j)=>`<div class="clap" style="--t:${[-2,1.5,-1][j%3]}deg"><div class="cb"><i></i></div><div class="cbd"><b>${r[0]}</b><span><small>Scene</small>${j+1}</span><span><small>Date</small>${r[1]}</span></div></div>`).join('')}</div></div>`;
@@ -745,7 +784,22 @@ function render(c,dir){
  if(car){const d=[...cur.querySelectorAll('.dots i')];car.addEventListener('scroll',()=>{const k=Math.round(car.scrollLeft/(car.children[0].offsetWidth+14));d.forEach((x,j)=>x.classList.toggle('on',j===k))},{passive:true})}
  if(c.t==='ch'){const bk=cur.querySelector('.bk3'),sp=cur.querySelector('.sp.cur');if(bk&&sp){const a=bk.getBoundingClientRect(),b=sp.getBoundingClientRect();const sc=b.height/a.height;bk.style.setProperty('--s',sc.toFixed(3));bk.style.setProperty('--dx',(b.left-a.left)+'px');bk.style.setProperty('--dy',(b.top+b.height/2-(a.top+a.height/2))+'px');const q=bk.querySelector('.bsp').getBoundingClientRect();bk.style.setProperty('--dx',(b.left-a.left+(b.left+b.width/2)-(q.left+q.width/2))+'px');bk.style.setProperty('--dy',(b.top+b.height/2-(a.top+a.height/2)+(b.top+b.height/2)-(q.top+q.height/2))+'px')}}
  if(c.t==='song')play(true);
+ if(!reduce&&!c.rv&&TZ.has(c.t)&&!seen.has(i))tease(pn,c);
+ seen.add(i);
  flow();
+}
+const TZ=new Set(['photo','stat','fly','menu']),seen=new Set();
+// show only the title, draw a line under it, then reveal the result
+function tease(pn,c){
+ pn.classList.add('tz');
+ const k=c.k.replace(/<[^>]+>/g,''),w=k.split(' ');
+ const o=document.createElement('div');o.className='tzo';
+ o.innerHTML=`<div class="tzk">${w.map((x,j)=>`<span style="animation-delay:${(.35+j*.09).toFixed(2)}s">${x}</span>`).join(' ')}</div><div class="tzl" style="animation-delay:${(.7+w.length*.09).toFixed(2)}s"></div>`;
+ const m=getComputedStyle(pn).backgroundColor.match(/[\d.]+/g)||[0,0,0],lum=(.2126*m[0]+.7152*m[1]+.0722*m[2])/255;
+ o.style.setProperty('--tzc',lum<.6?'#fff':'#2a1d24');
+ pn.appendChild(o);
+ pn._rv=()=>{if(!pn.classList.contains('tz'))return;clearTimeout(pn._t);o.classList.add('go');pn.classList.add('tzr');pn.classList.remove('tz');setTimeout(()=>o.remove(),500)};
+ pn._t=setTimeout(pn._rv,(2.4+w.length*.09)*1000);
 }
 function show(n){
  clearTimeout(tmr);
@@ -759,7 +813,8 @@ function show(n){
 }
 function slide(d){const car=cur.querySelector('[data-car]');if(!car)return;const w=car.children[0].offsetWidth+14;car.scrollTo({left:Math.round(car.scrollLeft/w+d)*w,behavior:reduce?'auto':'smooth'})}
 st.addEventListener('click',e=>{
- if(e.target.closest('[data-restart]')){last=-1;show(0);return}
+ if(cur.classList.contains('tz')){cur._rv();return}
+ if(e.target.closest('[data-restart]')){last=-1;seen.clear();show(0);return}
  if(e.target.closest('[data-go]')){show(i+1);return}
  const pl=e.target.closest('[data-play]');if(pl){play(audio.paused);return}
  const cv=e.target.closest('[data-cv]');if(cv){slide(+cv.dataset.cv);return}
@@ -779,6 +834,7 @@ phone.addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;
 st.addEventListener('click',e=>{if(sw){sw=false;e.stopImmediatePropagation()}},true);
 addEventListener('keydown',e=>{
  if(cur.querySelector('[data-car]')&&(e.key==='ArrowRight'||e.key==='ArrowLeft')&&!e.shiftKey){const car=cur.querySelector('[data-car]');const w=car.children[0].offsetWidth+14;const k=Math.round(car.scrollLeft/w),last=car.children.length-1;if((e.key==='ArrowRight'&&k<last)||(e.key==='ArrowLeft'&&k>0)){slide(e.key==='ArrowRight'?1:-1);return}}
+ if(e.key==='ArrowRight'&&cur.classList.contains('tz')){cur._rv();return}
  if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)});
 document.fonts&&document.fonts.ready.then(flow);
 show(0);
