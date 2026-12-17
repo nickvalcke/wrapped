@@ -546,6 +546,142 @@ ol.slp li .flg,ol.slp li .clp{margin-left:auto;flex:none;display:block}
  @keyframes grd{from{stroke-dasharray:1 1;stroke-dashoffset:1}to{stroke-dasharray:1 1;stroke-dashoffset:0}}
  @keyframes grpl{from{opacity:0;scale:.3}}
  @keyframes grc{from{opacity:0;translate:-50% 30px;rotate:-12deg}}}
+/* ===== Dec 17 Granola kit: paper, halftone cut-outs, hand-drawn ink, tape, punched paper ===== */
+.sp b{bottom:33cqw;transform:translateX(-50%) translateY(50%) rotate(180deg)}
+.pane:has(.gxc),.pane:has(.gnm){background:color-mix(in srgb,var(--a) 9%,#ede7da)!important;color:#221a1e}
+.pane:has(.gxc)::before,.pane:has(.gnm)::before{display:none!important}
+.gxc{justify-content:center;align-items:center;text-align:center;gap:14px;padding:56px 24px 44px;color:#221a1e;z-index:2}
+.gxc .k{font-family:Inter,sans-serif;font-size:16px;font-weight:500;letter-spacing:0;text-transform:none;color:#221a1e;opacity:.8;margin:0}
+.gv{font-family:Erode,Georgia,serif;font-size:100px;line-height:.95;letter-spacing:-.025em;font-weight:400;color:#221a1e}
+.gv.lg{font-size:54px;line-height:1.02}.gv small{font-size:.4em;letter-spacing:0}
+.gxc .s{font-family:Inter,sans-serif;font-size:16.5px;line-height:1.42;max-width:17em;color:#221a1e;background:none!important;padding:0;margin:0 auto}
+.gxc em,.gnm em{font-style:normal;color:inherit;text-decoration:none;font-weight:500;background:linear-gradient(transparent 56%,color-mix(in srgb,var(--a) 42%,transparent) 56% 92%,transparent 92%);padding:0 2px}
+.dd{position:absolute;fill:none;stroke:#221a1e;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;overflow:visible;pointer-events:none;z-index:3}
+.dd.ac{stroke:var(--a);stroke-width:2.6}
+.gvw{position:relative;display:inline-block;padding:2px 10px}
+.gvw .circ{left:-16%;top:-22%;width:132%;height:144%}
+.gpp{position:relative;background:#fffdf8;padding:30px 24px 26px;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:88%;box-shadow:0 10px 18px -8px #2a1d2440,0 1px 1px #2a1d2420}
+.torn{clip-path:polygon(0 2%,5% 0,11% 1.6%,18% .2%,26% 1.8%,34% .4%,43% 1.5%,52% 0,61% 1.7%,70% .3%,79% 1.6%,88% .2%,95% 1.4%,100% 0,100% 98%,94% 100%,86% 98.2%,77% 99.8%,68% 98.1%,58% 99.7%,49% 98.3%,40% 100%,31% 98.4%,22% 99.8%,13% 98.2%,6% 99.7%,0 98.4%)}
+.tape{position:absolute;width:78px;height:22px;background:#e6dcc5d9;box-shadow:0 1px 2px #0002;z-index:4;clip-path:polygon(0 10%,5% 0,12% 12%,20% 0,100% 0,95% 50%,100% 100%,88% 90%,80% 100%,0 100%,4% 50%)}
+.hc{position:absolute;z-index:1;filter:drop-shadow(0 8px 10px #2a1d2433) drop-shadow(0 1px 1px #2a1d2440)}
+.hc img{display:block;width:100%}
+.punch{position:relative;background:#fffdf8;padding:20px 26px 14px;box-shadow:0 6px 12px -4px #2a1d2440;-webkit-mask:radial-gradient(circle 4px at 8px 10px,#0000 95%,#000) 0 0/16px 100% repeat-x;mask:radial-gradient(circle 4px at 8px 10px,#0000 95%,#000) 0 0/16px 100% repeat-x}
+/* note */
+.g-note .gpp{rotate:-1.6deg}.g-note .gpp .tape{top:-9px;left:50%;translate:-50% 0;rotate:-4deg}
+.g-note .hc{width:44cqw;right:-4cqw;top:9%;rotate:6deg}
+/* strip: photo cut-out above a punched strip */
+.g-strip{justify-content:flex-start;padding-top:calc(9cqh + 74cqw)}
+.gvw .gu{left:0;bottom:-10px;width:100%;height:16px}
+.g-strip .hc{width:64cqw;left:50%;top:9%;translate:-52% 0;rotate:-3deg}
+.g-strip .punch{rotate:1.6deg}.g-strip .gv{font-size:84px}.g-strip .gv.lg{font-size:48px}
+.g-strip .arr{left:6%;top:calc(9cqh + 50cqw);width:26cqw;rotate:70deg}
+/* index card */
+.g-index .ix{position:relative;width:86%;background:#fffdf8 linear-gradient(90deg,transparent 30px,#e98a8a 30px 31.5px,transparent 31.5px),repeating-linear-gradient(#fffdf8 0 31px,#9fc2dc80 31px 32px);background-blend-mode:normal;padding:40px 22px 26px 46px;text-align:left;rotate:1.4deg;box-shadow:0 10px 18px -8px #2a1d2440;display:flex;flex-direction:column;gap:8px}
+.g-index .ix{background:linear-gradient(90deg,transparent 30px,#e98a8a 30px 31.5px,transparent 31.5px),repeating-linear-gradient(#fffdf8 0 31px,#a9c8de 31px 32px)}
+.g-index .ix .s{margin:0;max-width:none}.g-index .ix .k{opacity:.7}
+.g-index .tape{top:-10px;right:18px;rotate:8deg}
+.g-index .und{position:relative;width:70%;height:18px;margin-top:-6px}
+/* blob */
+.g-blob .blob{position:absolute;left:50%;top:42%;width:78cqw;aspect-ratio:1.1;translate:-50% -50%;background:color-mix(in srgb,var(--a) 60%,#fff);border-radius:43% 57% 61% 39%/47% 41% 59% 53%;z-index:0;animation:blb 12s ease-in-out infinite alternate}
+@keyframes blb{to{border-radius:58% 42% 38% 62%/39% 57% 43% 61%;rotate:14deg}}
+.g-blob .lbl{background:#fffdf8;padding:8px 16px;rotate:-2deg;box-shadow:0 4px 8px -3px #2a1d2440;position:relative;z-index:2}
+.g-blob .gvw,.g-blob .s{position:relative;z-index:2}
+.g-blob .hc{width:42cqw;right:2cqw;bottom:13%;rotate:-5deg;z-index:2}
+.g-blob .s{background:#fffdf8!important;padding:8px 12px;rotate:1deg;box-shadow:0 4px 8px -3px #2a1d2440}
+/* quote: speech-bubble cut-out */
+.g-quote .bub2{position:relative;background:#fffdf8;border-radius:30px;padding:30px 26px 26px;max-width:88%;rotate:-1.5deg;box-shadow:0 10px 18px -8px #2a1d2440;display:flex;flex-direction:column;align-items:center;gap:10px;z-index:2}
+.g-quote .bub2::after{content:"";position:absolute;left:22%;bottom:-20px;width:34px;height:28px;background:#fffdf8;clip-path:polygon(0 0,100% 0,10% 100%)}
+.g-quote .gv{font-size:56px;line-height:1.02}
+.g-quote .hc{width:40cqw;left:4cqw;bottom:6%;rotate:-6deg}
+.g-quote .s{margin-top:4px}
+/* wordle tiles */
+.tiles{display:flex;gap:4px;justify-content:center}
+.tiles i{display:grid;place-items:center;width:34px;height:34px;font:700 20px/1 Inter,sans-serif;font-style:normal;color:#fff;background:#787c7e;text-transform:uppercase}
+.tiles i.g{background:#6aaa64}.tiles i.y{background:#c9b458}
+@media(prefers-reduced-motion:no-preference){.tiles i{animation:tfl .6s var(--d) cubic-bezier(.3,.6,.3,1) both}@keyframes tfl{from{transform:rotateX(90deg);background:#fffdf8;color:transparent;box-shadow:inset 0 0 0 2px #d3d6da}}}
+@media(prefers-reduced-motion:no-preference){.dd path{stroke-dasharray:1 1;stroke-dashoffset:1;animation:ddw 1s .55s cubic-bezier(.5,0,.3,1) forwards}@keyframes ddw{to{stroke-dashoffset:0}}
+ .hc{animation:hci .8s cubic-bezier(.2,.8,.3,1.2) both}@keyframes hci{from{opacity:0;translate:0 26px}}}
+/* marquee + grid centres become torn notes */
+.card.sct .gpp{max-width:82%;rotate:-1.5deg}.card.sct .gpp .gv{font-size:72px}.card.sct .gpp .gv.lg{font-size:46px}
+.card.sct .gpp .tape{top:-9px;left:50%;translate:-50% 0;rotate:3deg}
+/* films: a torn notebook page */
+.g-films{justify-content:flex-start;padding-top:52px;gap:10px}
+.fl{position:relative;width:92%;background:#fffdf8;rotate:-1deg;padding:16px 16px 14px 44px;text-align:left;box-shadow:0 10px 18px -8px #2a1d2440;background-image:linear-gradient(90deg,transparent 32px,#e98a8a 32px 33.5px,transparent 33.5px),repeating-linear-gradient(transparent 0 26px,#a9c8de 26px 27px);background-position:0 12px}
+.fl ol{list-style:none;margin:0;padding:0;counter-reset:f}
+.fl li{position:relative;font-family:Erode,Georgia,serif;font-size:17.5px;line-height:27px;height:27px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;counter-increment:f}
+.fl li::before{content:counter(f);position:absolute;left:-30px;width:22px;text-align:right;font-family:Inter,sans-serif;font-size:11px;color:#b45a5a;top:1px}
+.fl li.nw{font-weight:500}.fl li.nw span{background:linear-gradient(transparent 50%,color-mix(in srgb,var(--a) 45%,transparent) 50% 90%,transparent 90%)}
+.fl .tape{top:-11px;left:40%;rotate:-3deg}
+.g-films .hd{display:flex;align-items:baseline;gap:12px}.g-films .hd .gv{font-size:64px}
+.g-films .s{font-size:14.5px}
+@media(prefers-reduced-motion:no-preference){.fl li{animation:fli .4s calc(.3s + var(--j)*.06s) ease both}@keyframes fli{from{opacity:0;translate:-8px 0}}}
+/* ikea: flat-pack instructions */
+.g-ikea{gap:12px}
+.ik{position:relative;width:90%;background:#fffdf8;padding:18px 16px 16px;rotate:.8deg;box-shadow:0 10px 18px -8px #2a1d2440;border:1.5px solid #221a1e}
+.ik .ih{display:flex;align-items:center;justify-content:space-between;border-bottom:1.5px solid #221a1e;padding-bottom:10px;margin-bottom:12px}
+.ik .ih b{font-family:Erode,Georgia,serif;font-weight:400;font-size:60px;line-height:.9}
+.ik .ih svg{width:92px;height:56px;fill:none;stroke:#221a1e;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.ik ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px 6px}
+.ik li{display:flex;flex-direction:column;align-items:center;gap:5px;font:500 10.5px/1.2 Inter,sans-serif;text-align:center}
+.ik li i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1.6px solid #221a1e;font:400 17px Erode,Georgia,serif;font-style:normal}
+.ik li:last-child i{background:var(--a);color:#fff;border-color:var(--a)}
+@media(prefers-reduced-motion:no-preference){.ik li{animation:ikp .45s calc(.5s + var(--j)*.1s) cubic-bezier(.2,.9,.3,1.3) both}}
+/* receipt */
+.g-rcp{gap:12px}
+.rc{position:relative;width:74%;background:#fffdf8;padding:22px 20px 30px;font:500 13px/1.7 ui-monospace,Menlo,monospace;color:#221a1e;text-align:left;rotate:-2deg;box-shadow:0 12px 20px -8px #2a1d2440;-webkit-mask:linear-gradient(#000 0 0) 0 0/100% calc(100% - 10px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 0 100%/14px 10px repeat-x;mask:linear-gradient(#000 0 0) 0 0/100% calc(100% - 10px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 0 100%/14px 10px repeat-x}
+.rc .rt{text-align:center;letter-spacing:.12em;font-size:12px;border-bottom:1.5px dashed #221a1e;padding-bottom:8px;margin-bottom:8px}
+.rc p{display:flex;margin:0}.rc p span{flex:1;overflow:hidden;white-space:nowrap}.rc p span::after{content:" ........................................"}
+.rc .tot{border-top:1.5px dashed #221a1e;margin-top:8px;padding-top:8px;align-items:baseline}
+.rc .tot b{font:400 52px/1 Erode,Georgia,serif;margin-left:auto}
+.rc .bc{height:34px;margin-top:12px;background:repeating-linear-gradient(90deg,#221a1e 0 2px,transparent 2px 4px,#221a1e 4px 5px,transparent 5px 8px,#221a1e 8px 11px,transparent 11px 12px)}
+.rc .tape{top:-10px;left:50%;translate:-50% 0;rotate:-2deg}
+.g-rcp .bag{right:4%;top:14%;width:26cqw}.g-rcp .ap{left:5%;bottom:20%;width:17cqw}.g-rcp .bg2{left:6%;top:16%;width:22cqw;rotate:-20deg}
+/* tally: Barcelona to Padova */
+.g-tly{gap:12px}
+.mp{position:relative;width:88%;height:120px;background:#fffdf8;rotate:-1.5deg;box-shadow:0 10px 18px -8px #2a1d2440}
+.mp svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.mp .rt2{fill:none;stroke:var(--a);stroke-width:2.6;stroke-dasharray:2 7;stroke-linecap:round}
+.mp circle{fill:#221a1e}.mp text{font:500 12px Inter,sans-serif;fill:#221a1e}.mp text.km{font:400 18px Erode,Georgia,serif}
+.tl{display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:center;width:88%}
+.tl svg{width:40px;height:30px;fill:none;stroke:#221a1e;stroke-width:2.2;stroke-linecap:round}
+@media(prefers-reduced-motion:no-preference){.tl svg{animation:fade2in .3s calc(.6s + var(--j)*.08s) both}@keyframes fade2in{from{opacity:0;scale:.6}}}
+/* calendar page */
+.g-cal{gap:12px}
+.cl2{position:relative;width:84%;background:#fffdf8;padding:28px 16px 16px;rotate:1.5deg;box-shadow:0 10px 18px -8px #2a1d2440;-webkit-mask:radial-gradient(circle 5px at 12px 12px,#0000 95%,#000) 0 0/24px 100% repeat-x;mask:radial-gradient(circle 5px at 12px 12px,#0000 95%,#000) 0 0/24px 100% repeat-x}
+.cl2 .mn{font:400 40px/1 Erode,Georgia,serif;margin-bottom:10px}
+.cl2 .dg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px 0;font:500 12.5px/26px Inter,sans-serif;text-align:center}
+.cl2 .dg span{position:relative}.cl2 .dg .dw{opacity:.45;font-size:10px}
+.cl2 .dg .on svg{position:absolute;left:50%;top:50%;width:34px;height:30px;translate:-50% -50%;fill:none;stroke:var(--a);stroke-width:2.4;stroke-linecap:round}
+.g-cal .hc{width:40cqw;right:0;top:6%;rotate:7deg;z-index:3}
+/* numbers: a scrapbook of five scraps */
+.gnm{position:absolute;inset:0;padding:52px 20px 30px;display:flex;flex-direction:column;gap:6px;color:#221a1e}
+.gnm .tt{font:400 30px/1.05 Erode,Georgia,serif;letter-spacing:-.01em;margin-bottom:4px}
+.gnm .ttu{position:relative;width:60%;height:16px;margin:-6px 0 6px}
+.nmg{position:relative;flex:1}
+.sc2{position:absolute;display:flex;flex-direction:column;align-items:flex-start;background:#fffdf8;padding:12px 14px;box-shadow:0 8px 14px -6px #2a1d2445;rotate:var(--r)}
+.sc2 b{font:400 46px/1 Erode,Georgia,serif;letter-spacing:-.02em}.sc2 span{font:500 13px/1.2 Inter,sans-serif;margin-top:4px}
+.sc2.cal{left:0;top:0;width:44%;padding-top:20px;-webkit-mask:radial-gradient(circle 4px at 9px 8px,#0000 95%,#000) 0 0/18px 100% repeat-x;mask:radial-gradient(circle 4px at 9px 8px,#0000 95%,#000) 0 0/18px 100% repeat-x}
+.sc2.chat{right:0;top:3%;width:50%;border-radius:22px 22px 22px 4px;background:color-mix(in srgb,var(--a) 30%,#fffdf8)}
+.sc2.pol{left:2%;top:31%;width:52%;padding:8px 8px 12px;background:#fffdf8}
+.sc2.pol img{width:100%;display:block;margin-bottom:8px}
+.sc2.tag{right:2%;top:39%;width:40%;border-radius:4px 14px 14px 4px;padding-left:24px;background:#f3d9a4}
+.sc2.tag::before{content:"";position:absolute;left:9px;top:50%;width:9px;height:9px;border-radius:50%;background:color-mix(in srgb,var(--a) 9%,#ede7da);translate:0 -50%;box-shadow:inset 0 0 0 1.5px #221a1e55}
+.sc2.stk{left:30%;top:69%;width:40%;background:#f7e58c;align-items:center}
+.sc2.stk img{position:absolute;right:-46%;top:-30%;width:62%;rotate:8deg;filter:drop-shadow(0 6px 8px #2a1d2433)}
+.sc2 .tape{top:-10px;left:30%;rotate:-6deg;width:60px}
+@media(prefers-reduced-motion:no-preference){.sc2{animation:scin .6s calc(.2s + var(--j)*.14s) cubic-bezier(.2,.8,.3,1.2) both}@keyframes scin{from{opacity:0;translate:0 24px;rotate:calc(var(--r) - 8deg)}}}
+/* lists: a little more branding */
+.card.lst .h{position:relative}
+.card.lst .hu{position:relative;display:block;width:62%;height:16px;margin-top:-4px}
+ol.slp li:nth-child(odd)::after{content:"";position:absolute;top:-8px;right:18px;width:46px;height:16px;background:#e6dcc5d9;rotate:6deg;box-shadow:0 1px 2px #0002}
+.card.lst .hcn{position:absolute;right:-6cqw;bottom:5%;width:38cqw;rotate:8deg;z-index:3}
+/* things we learned: each slip its own paper and colour */
+ol.slp.lrn li:nth-child(1){background:#fffdf8}ol.slp.lrn li:nth-child(2){background:#f7e58c}ol.slp.lrn li:nth-child(3){background:#f6d0dc}
+ol.slp li .clp{width:74px;height:56px}
+ol.slp li .clp svg{width:100%;height:100%;fill:none;stroke:#221a1e;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+ol.slp li .clp svg .f{fill:var(--a);stroke:none;opacity:.55}
+
+@keyframes ikp{from{opacity:0;scale:.5}}
 </style>
 </head>
 <body>
@@ -594,10 +730,10 @@ const L={
  'food-1':'Bronzo','food-2':'Achaar','food-3':'Maldita Barra','food-4':'Pirobo','restaurant-04':'Ochenta Grados','restaurant-07':'Bar Bocata 2','restaurant-09':'Bar Alegria','restaurant-12':'Público',
  'relive':'Road to Bassano, Jul 10','home-1':'Oct 1','home-2':'Oct 3','home-3':'Nov 14','home-4':'Nov 18','song-cover':'Don’t Cha'
 };
-const HAVE=new Set(["song-cover", "concert-nutcracker", "restaurant-04", "restaurant-07", "restaurant-09", "restaurant-12", "concert-beatles", "concert-onerepublic", "concert-skinshape", "first", "food-2", "food-4", "funniest", "home-1", "home-2", "home-3", "home-4", "host-bbq", "host-dinner", "host-thanksgiving", "jan17", "location-bilbao", "location-home", "m01", "m02", "m03", "m04", "m05a", "m05b", "m06", "m07", "m08", "m09", "m10", "m11", "m12", "museum-guggenheim", "museum-mnac", "nala-1", "nala-2", "nala-3", "nala-4", "nala-first", "relive", "sleeping", "together-1", "together-2", "together-3", "together-4", "together-5", "town-1", "town-2", "town-4", "town-5"]);
+const HAVE=new Set(["concert-beatles", "concert-nutcracker", "concert-onerepublic", "concert-skinshape", "first", "food-2", "food-4", "funniest", "home-1", "home-2", "home-3", "home-4", "host-bbq", "host-dinner", "host-raclette", "host-thanksgiving", "jan17", "location-bilbao", "location-home", "m01", "m02", "m03", "m04", "m05a", "m05b", "m06", "m07", "m08", "m09", "m10", "m11", "m12", "museum-guggenheim", "museum-mnac", "nala-05", "nala-06", "nala-07", "nala-08", "nala-09", "nala-1", "nala-11", "nala-12", "nala-15", "nala-16", "nala-17", "nala-18", "nala-2", "nala-20", "nala-21", "nala-22", "nala-24", "nala-26", "nala-27", "nala-28", "nala-29", "nala-3", "nala-31", "nala-32", "nala-33", "nala-35", "nala-36", "nala-38", "nala-39", "nala-4", "nala-40", "nala-41", "nala-42", "nala-44", "nala-45", "nala-46", "nala-47", "nala-48", "nala-49", "nala-50", "nala-51", "nala-first", "relive", "restaurant-04", "restaurant-07", "restaurant-09", "restaurant-12", "sleeping", "song-cover", "together-08", "together-09", "together-1", "together-11", "together-12", "together-14", "together-15", "together-16", "together-17", "together-18", "together-19", "together-2", "together-21", "together-22", "together-23", "together-24", "together-25", "together-26", "together-27", "together-28", "together-29", "together-3", "together-30", "together-31", "together-32", "together-34", "together-35", "together-4", "together-43", "together-44", "together-47", "together-49", "together-5", "together-50", "town-06", "town-07", "town-08", "town-09", "town-1", "town-10", "town-11", "town-12", "town-13", "town-14", "town-15", "town-16", "town-17", "town-18", "town-2", "town-20", "town-21", "town-22", "town-23", "town-24", "town-25", "town-31", "town-32", "town-4", "town-5"]);
 const PMf=(a='',b='2026')=>`<svg class="pm" viewBox="0 0 160 110" aria-hidden="true"><defs><filter id="pmr" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.7" result="m"/><feComposite in="d" in2="m" operator="in"/></filter><path id="pmc" d="M55 18a37 37 0 1 1 -0.1 0"/></defs><g filter="url(#pmr)"><circle cx="55" cy="55" r="44"/><circle cx="55" cy="55" r="30"/><text font-size="9.5" letter-spacing="2"><textPath href="#pmc">BARCELONA · ${b} · BARCELONA ·</textPath></text>${a?`<text x="55" y="52" font-size="11" text-anchor="middle">${a}</text><text x="55" y="66" font-size="11" text-anchor="middle" font-weight="700">${b}</text>`:`<text x="55" y="59" font-size="12" text-anchor="middle" font-weight="700">${b}</text>`}${[0,1,2,3,4].map(k=>`<path d="M96 ${32+k*11} q8 -6 16 0 t16 0 t16 0 t16 0"/>`).join('')}</g></svg>`;
 const PM=PMf('DEC','24');
-const ph=(id,c='')=>`<span class="ph ${c}"><span class="im" data-l="${L[id]||id}"><img src="photos/${id}.jpg" alt="" onerror="this.remove()"></span></span>`;
+const ph=(id,c='')=>`<span class="ph ${c}"><span class="im" data-l="${L[id]||id}"><img src="photos/${c.includes('sq')?'t/':''}${id}.jpg" alt="" decoding="async" onerror="this.remove()"></span></span>`;
 const S=[];let pal='intro';
 const add=o=>S.push(Object.assign({p:pal},o));
 const ch=key=>{pal=key;add({t:'ch',b:key})};
@@ -617,18 +753,18 @@ add({t:'intro'});
 add({t:'nums',k:'Our 2026 in numbers',items:[['365','days'],['5,657','messages'],['508','photos of us'],['29','new towns'],['1','Nala']]});
 
 ch('food');
-q('New restaurants','How many new restaurants did we try together?',['14','8','22','31'],{v:'14',s:'More than <em>one new table a month</em>, from Lombarda in January to Pirobo in December.',sc:['food-2','restaurant-04','restaurant-07','restaurant-09','restaurant-12','food-4']});
+q('New restaurants','How many new restaurants did we try together?',['14','8','22','31'],{v:'14',s:'More than <em>one new table a month</em>, from Lombarda in January to Pirobo in December.',sc:['food-2','restaurant-04','restaurant-07','restaurant-09','restaurant-12','food-4','restaurant-03','restaurant-14']});
 add({t:'menu',k:'Cuisines explored',v:'11',items:[['Plant-based','Lombarda','Jan 9'],['Mediterranean & Middle Eastern','Maldita Barra','Jan 20'],['Indian','Achaar','Feb 14'],['Spanish small plates','Ochenta Grados','Apr 26'],['Venetian','Bronzo','May 9'],['Tapas & bocadillos','Bar Bocata','Jul 17'],['Argentine fire cooking','Can Brull','Aug 15'],['Mediterranean & Asian','Salero','Oct 28'],['Catalan market cooking','Público','Nov 14'],['Latin wine-bar tapas','Bocanariz','Nov 25'],['French bistro','Pirobo','Dec 2']]});
-q('Our regular','Which restaurant did we book the most?',['Maldita Barra','Bronzo','Boro Bar','Salero'],{v:'Maldita Barra',s:'<em>4 bookings together.</em> It bookends the year, January and November.'});
+q('Our regular','Which restaurant did we book the most?',['Maldita Barra','Bronzo','Boro Bar','Salero'],{gk:'index',v:'Maldita Barra',s:'<em>4 bookings together.</em> It bookends the year, January and November.'});
 add({t:'photo',k:'Culinary discovery of the year',v:'Pirobo',id:'food-4',s:'New in Gràcia. <em>First visit, Dec 2.</em>'});
 
 ch('far');
-q('New towns','How many new towns did we explore together?',['29','12','18','24'],{v:'29',s:'Across <em>3 countries</em>. A new town roughly every 12 days.',sc:['town-1','town-2','town-3','town-4','town-5']});
+q('New towns','How many new towns did we explore together?',['29','12','18','24'],{v:'29',s:'Across <em>3 countries</em>. A new town roughly every 12 days.',sc:['town-1','town-2','town-4','town-5','town-06','town-07','town-08','town-09','town-10','town-11','town-12','town-13','town-14','town-15','town-16','town-17','town-20','town-21','town-22','town-23','town-24','town-25','town-32']});
 add({t:'list',k:'Where they were',items:[['USA','13 towns'],['Spain','12 towns'],['Italy','4 towns']]});
 add({t:'fly',k:'Kilometres flown together',v:'26,400',s:'<em>Two thirds of the way</em> around the Earth.'});
-q('Up in the air','How many hours did we spend on planes together?',['40 h','18 h','26 h','33 h'],{v:'40 h',s:'More than <em>a day and a half</em> airborne.'});
-q('Barcelona to Padova','How many times would our travels stretch Barcelona to Padova?',['29','12','47','8'],{v:'29.3×',s:'902 km as the crow flies. <em>26,400 km</em> together.'});
-q('Most adventurous month','Which month did we go the furthest?',['September','April','July','October'],{v:'September',pm:['SEP','2026'],s:'<em>14 towns</em> across California and 75% of the year’s flying.'});
+q('Up in the air','How many hours did we spend on planes together?',['40 h','18 h','26 h','33 h'],{gk:'strip',hp:'together-16',v:'40 h',s:'More than <em>a day and a half</em> airborne.',dd:[['cloud','left:6%;top:6%;width:22cqw'],['cloud','right:6%;top:40%;width:16cqw']]});
+q('Barcelona to Padova','How many times would our travels stretch Barcelona to Padova?',['29','12','47','8'],{gk:'tly',v:'29.3×',s:'902 km as the crow flies. <em>26,400 km</em> together.'});
+q('Most adventurous month','Which month did we go the furthest?',['September','April','July','October'],{gk:'cal',hp:'town-23',v:'September',off:1,on:[10,12,16,17],s:'<em>14 towns</em> across California and 75% of the year’s flying.'});
 q('Museums','How many museums did we visit?',['2','1','3','5'],{t:'grid',v:'2',items:[['museum-guggenheim','Guggenheim Bilbao','Apr 26'],['museum-mnac','MNAC, Palau Nacional','May 23']]});
 q('Concerts','How many concerts did we go to?',['4','6','8','2'],{t:'car',h:'4 concerts',items:[['concert-beatles','January','Candlelit Beatles · Jan 10'],['concert-onerepublic','July','OneRepublic · Bassano Music Park · Jul 10'],['concert-skinshape','November','Skinshape · Sala Apolo · Nov 19'],['concert-nutcracker','December','The Nutcracker, Liceu · Dec 8']]});
 add({t:'list',k:'At the cinema',items:[['Project Hail Mary','Apr 9'],['The Devil Wears Prada','May 24'],['The Odyssey','Jul 21']]});
@@ -636,44 +772,44 @@ add({t:'list',k:'Things we learned together',items:[['Raising a puppy',''],['Hos
 q('Unofficial song of the year','Which song did we have on repeat?',['Don’t Cha','Les filles désir','Opal (Four Tet Remix)','Bulletproof'],{t:'song',v:'Don’t Cha',a:'Bella Ora',s:'You found it and <em>kept listening non stop</em>. It quickly became our summer song.'});
 
 ch('near');
-q('Movie nights','How many films did we watch at home?',['12','6','16','22'],{v:'12',s:'The latest: <em>The Drama</em>, with Zendaya and Robert Pattinson.'});
-q('IKEA trips','How many trips to IKEA?',['7','6','4','2'],{v:'7',s:'Two store visits, a big online order, three return runs <em>and one more</em>.'});
-q('Dinners for friends','How many times did we host friends for dinner?',['3','5','8','1'],{t:'car',h:'3 full houses',items:[['host-bbq','July','Roof BBQ for the Spain World Cup final'],['host-dinner','August','A big dinner at ours'],['host-thanksgiving','November','Thanksgiving with Dithara and Jaume']]});
-q('Grocery runs','How many grocery trips this year?',['209','123','150','260'],{v:'≈209',s:'A supermarket run <em>every 1.6 days</em>.',art:'groc'});
+q('Movie nights','How many films did we watch at home?',['12','6','16','22'],{gk:'films',v:'12',items:['Point Break','Despite Everything','The Holiday','Kiki’s Delivery Service','Knives Out','Leave the World Behind','The Hand of God','Train Dreams','Sounds Like Love','The Lion King','Ice Age','The Drama'],s:'The latest: <em>The Drama</em>, with Zendaya and Robert Pattinson.'});
+q('IKEA trips','How many trips to IKEA?',['7','6','4','2'],{gk:'ikea',v:'7',items:['Store visit','Store visit','Big online order','Return run','Return run','Return run','And one more'],s:'Two store visits, a big online order, three return runs <em>and one more</em>.'});
+q('Dinners for friends','How many times did we host friends for dinner?',['4','5','8','2'],{t:'car',h:'4 full houses',items:[['host-bbq','July','Roof BBQ for the Spain World Cup final'],['host-dinner','August','A big dinner at ours'],['host-thanksgiving','November','Thanksgiving with Dithara and Jaume'],['host-raclette','December','Raclette on the roof · Dec 13']]});
+q('Grocery runs','How many grocery trips this year?',['209','123','150','260'],{gk:'rcp',v:'≈209',rows:[['Days so far','341'],['Days with a run','≈209'],['One run every','1.6 days']],s:'A supermarket run <em>every 1.6 days</em>.'});
 
 ch('docs');
-q('Photos of us','How many photos have both of us in them?',['508','250','800','1,200'],{v:'508',s:'And <em>974</em> with you in them, on 119 days.',sc:['together-1','together-2','together-3','together-4','together-5']});
+q('Photos of us','How many photos have both of us in them?',['508','250','800','1,200'],{v:'508',s:'And <em>974</em> with you in them, on 119 days.',sc:['together-1','together-2','together-3','together-4','together-5','together-08','together-09','together-11','together-12','together-14','together-15','together-16','together-17','together-18','together-19','together-21','together-22','together-23','together-24','together-25','together-26','together-27','together-28','together-29','together-30','together-31','together-32','together-34','together-35','together-43','together-44','together-47','together-49','together-50']});
 q('Most photographed place','Where did we take the most photos?',['Home','Bilbao','San Sebastián','Venice'],{t:'grid',v:'Home',items:[['location-home','Home in Gràcia','586 photos on 110 days'],['location-bilbao','Bilbao','236 photos in 4 days']]});
 add({t:'photo',k:'First photo of 2026',id:'first',s:'Jan 1, 00:02. <em>Under 3 minutes</em> into the year.'});
-q('Days with a photo','On how many days did we take a photo?',['328','290','250','341'],{v:'328',s:'Out of 341. <em>Only 13 days</em> without a picture.'});
+q('Days with a photo','On how many days did we take a photo?',['328','290','250','341'],{gk:'blob',hp:'together-21',v:'328',s:'Out of 341. <em>Only 13 days</em> without a picture.'});
 q('Biggest photo day','Most photos taken in a single day?',['217','98','150','340'],{t:'photo',id:'jan17',v:'217',s:'<em>Jan 17.</em> More than 12 times an average day.'});
 add({t:'car',k:'A favourite from every month',items:[['m01','January','Candlelit Beatles night'],['m02','February','Valentine’s'],['m03','March','Montornès'],['m04','April','Apr 10, before I left for San Francisco'],[['m05a','m05b'],'May','Your birthday, May 10'],['m06','June','Jun 24, at home'],['m07','July','Bassano del Grappa'],['m08','August','Sant Boi de Lluçanès'],['m09','September','Picking up Nala'],['m10','October','Treponti'],['m11','November','Nov 1'],['m12','December','Dec 2']]});
 add({t:'photo',k:'Funniest photo',id:'funniest',s:'Messy hair, and we sent it to the hotel. <em>San Sebastián, May 17.</em>'});
 add({t:'photo',k:'Caught sleeping',id:'sleeping',s:'Nov 8, 08:02. <em>You and Nala.</em>'});
 
 ch('say');
-add({t:'stat',k:'Messages',v:'5,657',s:'<em>One every 87 minutes</em>, all year long.'});
-q('Most used emoji','Which emoji did we send the most?',['❤️','😘','🩷','🥰'],{v:'❤️',s:'<em>199 times.</em> No contest.'});
-q('Most used phrase','What did we say the most?',['“Hey love”','“Let me know”','“How is it going”','“Love you so much”'],{v:'“Hey love”',s:'<em>58 times.</em> More than once a week, every week.'});
-q('“I love you”','How many times did we write “I love you”?',['52','25','90','140'],{v:'52',s:'About once a week, in writing. <em>In person not counted.</em>'});
+add({t:'stat',gk:'note',k:'Messages',v:'5,657',dd:[['spark','left:12%;top:16%;width:26px'],['plus','right:14%;bottom:22%;width:18px']],s:'<em>One every 87 minutes</em>, all year long.'});
+q('Most used emoji','Which emoji did we send the most?',['❤️','😘','🩷','🥰'],{gk:'index',v:'❤️',nc:1,s:'<em>199 times</em> this year.',dd:[['heart','right:8%;top:12%;width:22cqw;rotate:12deg']]});
+q('Most used phrase','What did we say the most?',['“Hey love”','“Let me know”','“How is it going”','“Love you so much”'],{gk:'quote',v:'“Hey love”',nc:1,s:'<em>58 times.</em> More than once a week, every week.',dd:[['spark','right:12%;top:20%;width:28px']]});
+q('“I love you”','How many times did we write “I love you”?',['52','25','90','140'],{gk:'note',v:'52',dd:[['heart','left:8%;top:14%;width:20cqw;rotate:-10deg'],['heart','right:10%;bottom:18%;width:14cqw;rotate:14deg']],s:'About once a week, in writing. <em>In person not counted.</em>'});
 add({t:'list',k:'Words we made up',items:[['Nickolino',''],['bb boy',''],['Nalalinda',''],['petit batou',''],['NALALAALAL','']]});
-q('Most asked question','What did we ask each other the most?',['“How are you?”','“How’s it going?”','“What do you think?”','“Where are you?”'],{v:'“How are you?”',s:'<em>21 times.</em> Mostly you checking in on me.'});
+q('Most asked question','What did we ask each other the most?',['“How are you?”','“How’s it going?”','“What do you think?”','“Where are you?”'],{gk:'blob',v:'“How are you?”',nc:1,s:'<em>21 times.</em> Mostly you checking in on me.'});
 
 ch('nala');
 add({t:'photo',k:'Dog parents for',id:'nala-first',v:'89 days',s:'By Christmas. <em>Since September 27.</em>'});
-q('Walks with Nala','How many walks with Nala so far?',['148','75','110','200'],{v:'148',s:'About <em>two a day</em> since she arrived.'});
-q('Photos of Nala','How many photos of Nala?',['250','120','180','400'],{v:'250',s:'<em>29% of everything</em> since she arrived.',sc:['nala-1','nala-2','nala-3','nala-4'],grid:['nala-1','nala-2','nala-3','nala-4','nala-first','m09','home-1','home-4','sleeping']});
-q('Her nicknames','How many nicknames has Nala picked up?',['7','3','12','20'],{t:'list',items:[['Nalalinda',''],['Baby girl',''],['Crazy',''],['Monster',''],['Tornala',''],['NALALAALAL','']],h:'7 nicknames'});
-add({t:'stat',k:'Most said since Nala',v:'“Good girl…<br>sometimes”',s:''});
+q('Walks with Nala','How many walks with Nala so far?',['148','75','110','200'],{gk:'strip',hp:'nala-46',v:'148',s:'About <em>two a day</em> since she arrived.',dd:[['paw','right:10%;top:52%;width:30px;rotate:20deg'],['paw','right:22%;top:58%;width:26px;rotate:-10deg']]});
+q('Photos of Nala','How many photos of Nala?',['250','120','180','400'],{v:'250',s:'<em>29% of everything</em> since she arrived.',sc:['nala-1','nala-2','nala-3','nala-4'],grid:['nala-first','nala-1','nala-2','nala-3','nala-4','nala-05','nala-06','nala-07','nala-08','nala-09','nala-11','nala-12','nala-15','nala-16','nala-17','nala-18','nala-20','nala-21','nala-22','nala-24','nala-26','nala-27','nala-28','nala-29','nala-31','nala-32','nala-33','nala-35','nala-36','nala-38','nala-39','nala-40','nala-41','nala-42','nala-44','nala-45','nala-46','nala-47','nala-48','nala-49','nala-50','nala-51']});
+q('Her nicknames','How many nicknames has Nala picked up?',['7','3','12','20'],{t:'list',items:[['Nalalinda',''],['Baby girl',''],['Crazy',''],['Monster',''],['Tornala',''],['NALALAALAL','']],h:'7 nicknames',hp:'nala-51'});
+add({t:'stat',gk:'quote',hp:'nala-05',nc:1,k:'Most said since Nala',v:'“Good girl…<br>sometimes”',s:''});
 add({t:'ba',k:'Before and after Nala',rows:[['Messages a day','15.6','20.2'],['After 23:00','5.7%','1.4%'],['Share of videos','13%','23%'],['Taxis a week','2.3','1.1']]});
 
 ch('us');
 add({t:'stat',k:'Biggest shared obsession',v:'Nala',s:'<em>250 photos</em>, 36 messages, 7 nicknames in 10 weeks.',sc:['nala-1','nala-2','nala-3','nala-4']});
-add({t:'stat',k:'Favourite shared ritual',v:'Wordle',s:'<em>Before bed.</em> Side by side, never a contest.'});
-add({t:'stat',k:'Most unexpected memory',v:'Tango',s:'<em>Deeply enjoying</em> learning tango with you.'});
-add({t:'list',k:'Things I can’t live without',items:[['Waiting for you up the stairs',''],['Your Italian when you’re scared',''],['Tea together',''],['A slow weekend walk','']]});
+add({t:'stat',gk:'note',tiles:['g','y','g','x','g','g'],k:'Favourite shared ritual',v:'Wordle',s:'<em>Before bed.</em> Side by side, never a contest.'});
+add({t:'stat',gk:'blob',k:'Most unexpected memory',v:'Tango',dd:[['note','left:10%;top:18%;width:26px'],['note','right:12%;top:26%;width:22px;rotate:12deg']],s:'<em>Deeply enjoying</em> learning tango with you.'});
+add({t:'list',k:'Things I can’t live without',items:[['Hearing you walk up the stairs, coming home from work',''],['Your Italian when you’re scared',''],['Tea together',''],['A slow weekend walk','']]});
 add({t:'photo',k:'A moment I’d happily relive',id:'relive',s:'Driving to <em>Bassano del Grappa</em>, Jul 10.'});
-add({t:'stat',k:'Coming home',v:'Our lil family',s:'Coming home now <em>warms my heart.</em>'});
+add({t:'stat',gk:'strip',hp:'nala-first',k:'Coming home',v:'Our lil family',dd:[['house','right:8%;top:44%;width:20cqw']],s:'Coming home now <em>warms my heart.</em>'});
 add({t:'car',k:'Doing nothing together',items:[['home-1','October','On the floor with Nala'],['home-2','October','A lazy afternoon on the terrace'],['home-3','November','Just us'],['home-4','November','You and Nala']]});
 pal='end';
 add({t:'outro',h:'Here’s to the <em>[next]</em> one.',s:'365 days · 29 towns · 1 Nala'});
@@ -708,9 +844,9 @@ const GROC=`<div class="groc" aria-hidden="true"><div class="cloth"></div><svg w
 const FLAG={USA:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#b8323a"/><g fill="#f6f1e7"><rect y="1.54" width="30" height="1.54"/><rect y="4.62" width="30" height="1.54"/><rect y="7.7" width="30" height="1.54"/><rect y="10.78" width="30" height="1.54"/><rect y="13.86" width="30" height="1.54"/><rect y="16.94" width="30" height="1.54"/></g><rect width="13" height="10.8" fill="#2b3a6e"/></svg>',
  Spain:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#c23a2b"/><rect y="5" width="30" height="10" fill="#f1c232"/></svg>',
  Italy:'<svg viewBox="0 0 30 20"><rect width="10" height="20" fill="#3d8a4f"/><rect x="10" width="10" height="20" fill="#f6f1e7"/><rect x="20" width="10" height="20" fill="#c23a2b"/></svg>'};
-const CLIP={'Raising a puppy':'<svg viewBox="0 0 60 44"><path d="M12 40c-2-10 2-18 10-20l16-1c6 0 10-4 12-9l3 1c1 6-1 11-5 14v15h-5l-1-10-14 1-2 9h-5l-1-8c-2 2-4 5-3 8z"/><path d="M50 10c2-5 6-7 9-5-1 3-3 5-6 6z"/><circle cx="51.5" cy="12.6" r="1.1" fill="#fbf8f1"/><path d="M12 24c-5-1-9-4-10-9 3 0 6 2 8 5"/></svg>',
- 'Hosting':'<svg viewBox="0 0 60 44"><circle cx="14" cy="13" r="6"/><circle cx="30" cy="10" r="6.5"/><circle cx="46" cy="13" r="6"/><path d="M3 42c0-11 5-18 11-18s11 7 11 18z"/><path d="M18 42c0-13 5-21 12-21s12 8 12 21z"/><path d="M35 42c0-11 5-18 11-18s11 7 11 18z"/></svg>',
- 'Tango':'<svg viewBox="0 0 60 44"><circle cx="22" cy="6" r="4.4"/><circle cx="35" cy="7.5" r="4.2"/><path d="M18 12c3-1 6-1 8 1l4 5 4-5c2-2 5-2 7 0l-2 10c4 6 8 12 10 20H32l2-13-5-6-4 6 3 13h-5l-4-13-4 13h-5l5-17c-1-5 0-10 2-14z"/></svg>'};
+const CLIP={'Raising a puppy':'<svg viewBox="0 0 80 60"><circle class="f" cx="40" cy="26" r="17"/><path d="M28 22 C 28 12 52 12 52 22 C 54 32 48 38 40 38 C 32 38 26 32 28 22 Z"/><path d="M29 17 C 20 14 16 28 22 33 C 26 31 27 26 28 22 M51 17 C 60 14 64 28 58 33 C 54 31 53 26 52 22"/><path d="M35 25 v.5 M45 25 v.5" style="stroke-width:3"/><path d="M38 30 L42 30 L40 32.5 Z M40 32.5 C 39 35 36 35 35 34 M40 32.5 C 41 35 44 35 45 34"/><path d="M31 38 C 26 46 26 54 29 57 H51 C 54 54 54 46 49 38 M36 57 V50 M44 57 V50 M51 50 C 62 52 66 42 60 38"/></svg>',
+ 'Hosting':'<svg viewBox="0 0 80 60"><ellipse class="f" cx="40" cy="38" rx="34" ry="9"/><path d="M6 40 H74 M12 40 V58 M68 40 V58"/><path d="M14 37 a8 3 0 1 0 16 0 a8 3 0 1 0 -16 0 M34 37 a8 3 0 1 0 16 0 a8 3 0 1 0 -16 0"/><path d="M56 22 C 56 31 64 31 64 22 Z M60 30 V38 M56 38 H64"/><path d="M50 37 V20 C 50 16 48 15 48 12 V6 H52 V12 C 52 15 50 16 50 20"/><path d="M20 28 C 18 24 22 22 20 18 M26 28 C 24 24 28 22 26 18"/></svg>',
+ 'Tango':'<svg viewBox="0 0 80 60"><circle class="f" cx="34" cy="34" r="20"/><path d="M8 46 C 18 46 28 40 34 33 C 38 29 45 30 45 36 V46 H41 L39 40 C 34 45 24 51 12 51 C 8 51 6 48 8 46 Z M43 46 L44 57"/><path d="M48 52 C 52 45 60 43 66 45 C 72 47 76 50 75 55 H48 Z M53 55 V57"/><path d="M60 10 V26 M60 10 L70 7 V23"/><path d="M57 26 a3 2.5 0 1 0 0.1 0 M67 23 a3 2.5 0 1 0 0.1 0"/></svg>'};
 const ACC=c=>{const m=(BK[c]?BK[c].pat:'').match(/#[0-9a-f]{6}/gi)||[];return m.find(x=>x.toLowerCase()!==BK[c].c.toLowerCase())||'#fbf8f1'};
 let swn=0,bgn=0,oln=0;const OUTL=['G','S','B','K','a','g','r'];
 const SWD='M430 70 C270 150 168 290 186 450 S320 690 440 730';
@@ -727,7 +863,74 @@ const unit=v=>v.replace(/^([\d.,]+)\s?(h|×)$/,'$1<small class="u">$2</small>');
 const shot=x=>Array.isArray(x)?`<div class="pair">${x.map(y=>ph(y)).join('')}</div>`:ph(x);
 const yr='2026 ✦ ';
 const seed=(a,n)=>a.map((v,j)=>[((j+1)*7919*(n+3))%101,v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+// ===== Dec 17 Granola kit =====
+const DDP={
+ circ:['0 0 220 120','M30 62 C 12 24, 96 4, 152 12 S 216 46, 196 80 S 102 118, 52 104 S 2 62, 42 30 L 66 22'],
+ und:['0 0 200 20','M4 12 C 28 4, 48 18, 78 10 S 128 2, 158 11 S 188 16, 196 7'],
+ spark:['0 0 30 30','M15 2 V28 M2 15 H28 M7 7 L23 23 M23 7 L7 23'],
+ plus:['0 0 20 20','M10 2 V18 M2 10 H18'],
+ arrow:['0 0 110 60','M6 52 C 26 14, 64 6, 98 18 M84 8 L99 18 L86 30'],
+ cloud:['0 0 90 44','M12 38 H76 C 88 38 88 22 76 22 C 76 8 58 4 50 14 C 44 4 26 6 26 20 C 12 18 6 36 12 38 Z'],
+ house:['0 0 80 70','M10 64 V30 L40 6 L70 30 V64 Z M32 64 V44 H48 V64 M54 16 V6 H62 V22'],
+ heart:['0 0 100 92','M50 86 C 10 60 2 30 22 16 C 36 6 48 14 50 28 C 54 12 68 6 80 14 C 100 30 90 60 50 86 Z M40 90 C 30 84 20 76 12 66'],
+ loop:['0 0 160 60','M4 40 C 30 40 40 10 64 12 C 90 14 80 50 60 46 C 40 42 60 8 96 14 C 126 20 140 34 156 30'],
+ apple:['0 0 60 52','M30 14 C 20 6 6 14 10 30 C 14 46 26 50 30 44 C 34 50 46 46 50 30 C 54 14 40 6 30 14 Z M30 14 C 30 8 32 4 36 2 M32 8 C 38 4 44 6 46 10 C 40 12 36 10 32 8'],
+ bread:['0 0 80 50','M6 40 C 20 20 50 6 70 8 C 76 10 74 18 66 24 C 50 36 24 46 10 46 C 4 46 2 44 6 40 Z M24 34 L 30 26 M36 28 L 42 20 M48 22 L 54 15'],
+ bag:['0 0 70 74','M10 22 H60 L56 70 H14 Z M24 22 C 24 8 46 8 46 22 M30 22 C 28 12 34 8 36 14 M40 22 C 42 10 50 10 48 18'],
+ paw:['0 0 40 40','M20 36 C 10 36 10 26 20 22 C 30 26 30 36 20 36 Z M8 20 a4 5 0 1 0 0.1 0 M16 12 a4 5 0 1 0 0.1 0 M26 12 a4 5 0 1 0 0.1 0 M33 20 a4 5 0 1 0 0.1 0'],
+ note:['0 0 30 40','M10 32 a5 4 0 1 0 0.1 0 M15 32 V6 L27 3 V26 M27 26 a5 4 0 1 0 -0.1 0']
+};
+const dd=(k,cls='',st='')=>{const [vb,d]=DDP[k];return `<svg class="dd ${cls}" style="${st}" viewBox="${vb}" aria-hidden="true">${d.split(' M').map((p,j)=>`<path pathLength="1" d="${j?'M':''}${p}"/>`).join('')}</svg>`};
+const hcut=(id,cls='')=>`<div class="hc ${cls}"><img src="photos/h/${id}.webp" alt="" decoding="async"></div>`;
+const tape=(st='')=>`<i class="tape" style="${st}"></i>`;
+const gvl=v=>v.replace(/<[^>]+>/g,'').length>6?' lg':'';
+function gx(c){
+ const g=c.gk||'note',k=`<div class="k">${c.k}</div>`,s=c.s?`<div class="s">${c.s}</div>`:'';
+ const V=c.tiles?`<div class="tiles">${[...c.v].map((x,j)=>`<i class="${c.tiles[j]}" style="--d:${(.5+j*.14).toFixed(2)}s">${x}</i>`).join('')}</div>`:`<div class="gvw"><div class="gv${gvl(c.v)}">${c.v}</div>${c.nc?'':c.v.replace(/<[^>]+>/g,'').length>5?dd('und','gu ac'):dd('circ','circ ac')}</div>`;
+ const hc=c.hp?hcut(c.hp):'',deco=(c.dd||[]).map(([n,st])=>dd(n,'',st)).join('');
+ const wrap=inner=>`<div class="card gxc g-${g}">${inner}${deco}</div>`;
+ switch(g){
+ case 'strip':return wrap(`${hc}${dd('arrow','arr')}${k}<div class="punch">${V}</div>${s}`);
+ case 'index':return wrap(`${hc}<div class="ix">${tape()}${k}${V}${s}</div>`);
+ case 'blob':return wrap(`<div class="blob"></div><div class="lbl">${k}</div>${V}${s}${hc}`);
+ case 'quote':return wrap(`${hc}<div class="bub2">${k}${V}${s}</div>`);
+ case 'films':{const t=c.items.map((x,j)=>`<li style="--j:${j}"${j===c.items.length-1?' class="nw"':''}><span>${x}</span></li>`).join('');return wrap(`<div class="hd"><div class="gv">${c.v}</div>${k}</div><div class="fl">${tape()}<ol>${t}</ol></div>${s}`);}
+ case 'ikea':return wrap(`${k}<div class="ik"><div class="ih"><b>${c.v}×</b><svg viewBox="0 0 96 58"><path d="M6 20 L40 8 L76 20 L42 32 Z M6 20 V44 L42 56 V32 M76 20 V44 L42 56 M22 26 L58 14"/><path d="M84 6 H92 V44"/></svg></div><ol>${c.items.map((x,j)=>`<li style="--j:${j}"><i>${j+1}</i>${x}</li>`).join('')}</ol></div>${s}`);
+ case 'rcp':return wrap(`${dd('bag','bag')}${dd('apple','ap')}${dd('bread','bg2')}${k}<div class="rc">${tape()}<div class="rt">SUPERMARKET · 2026</div>${c.rows.map(r=>`<p><span>${r[0]}</span>${r[1]}</p>`).join('')}<p class="tot"><span>TOTAL RUNS</span><b>${c.v}</b></p><div class="bc"></div></div>${s}`);
+ case 'tly':{let m='';const full=Math.floor(parseFloat(c.v)),gp=Math.floor(full/5),rest=full%5;
+  for(let j=0;j<gp;j++)m+=`<svg viewBox="0 0 40 30" style="--j:${j}"><path d="M7 4 V26 M15 3 V27 M23 4 V26 M31 3 V26 M2 22 L38 7"/></svg>`;
+  if(rest)m+=`<svg viewBox="0 0 40 30" style="--j:${gp}"><path d="${Array.from({length:rest},(_,j)=>`M${7+j*8} 4 V26`).join(' ')}"/></svg>`;
+  m+=`<svg viewBox="0 0 40 30" style="--j:${gp+1}"><path d="M7 17 V26" style="stroke:var(--a)"/></svg>`;
+  return wrap(`${k}<div class="mp"><svg viewBox="0 0 340 120" preserveAspectRatio="none"><path class="rt2" d="M44 88 C 90 100 120 40 170 56 C 214 70 220 22 296 34"/><circle cx="44" cy="88" r="5"/><circle cx="296" cy="34" r="5"/><text x="30" y="110">Barcelona</text><text x="262" y="22">Padova</text><text class="km" x="150" y="96">902 km</text></svg>${tape('top:-10px;right:20px;rotate:6deg')}</div><div class="punch"><div class="gv">${c.v}</div></div><div class="tl">${m}</div>${s}`);}
+ case 'cal':{const days=['M','T','W','T','F','S','S'].map(d=>`<span class="dw">${d}</span>`).join('');let g2='';for(let j=0;j<c.off;j++)g2+='<span></span>';for(let d=1;d<=30;d++)g2+=c.on.includes(d)?`<span class="on">${d}<svg viewBox="0 0 34 30"><path pathLength="1" d="M8 8 C 18 0 34 6 30 18 C 26 30 6 30 4 18 C 2 10 10 6 16 6" style="stroke-dasharray:1 1;stroke-dashoffset:1;animation:ddw .7s calc(.8s + ${c.on.indexOf(d)}*.2s) forwards"/></svg></span>`:`<span>${d}</span>`;
+  return wrap(`${hc}${k}<div class="cl2"><div class="mn">${c.v}</div><div class="dg">${days}${g2}</div></div>${s}`);}
+ default:return wrap(`${hc}<div class="gpp torn">${tape()}${k}${V}${s}</div>`);
+ }
+}
+function gnums(c){
+ const it=c.items;
+ return `<div class="gnm"><div class="tt">${c.k}</div>${dd('und','ttu ac')}<div class="nmg">
+<div class="sc2 cal" style="--r:-3deg;--j:0"><b>${it[0][0]}</b><span>${it[0][1]}</span></div>
+<div class="sc2 chat" style="--r:2.5deg;--j:1"><b>${it[1][0]}</b><span>${it[1][1]}</span></div>
+<div class="sc2 pol" style="--r:-4deg;--j:2">${tape()}<img src="photos/h/together-1.webp" alt=""><b>${it[2][0]}</b><span>${it[2][1]}</span></div>
+<div class="sc2 tag" style="--r:5deg;--j:3"><b>${it[3][0]}</b><span>${it[3][1]}</span></div>
+<div class="sc2 stk" style="--r:-2deg;--j:4"><img src="photos/h/nala-51.webp" alt=""><b>${it[4][0]}</b><span>${it[4][1]}</span></div>
+</div>${dd('spark','','right:8%;top:58px;width:24px')}${dd('loop','ac','left:46%;bottom:5%;width:34cqw;rotate:-12deg')}</div>`;
+}
+// preload every photo the story uses, in story order, a few at a time
+function preload(){
+ const seen=new Set(),q=[];
+ const push=u=>{if(!seen.has(u)){seen.add(u);q.push(u)}};
+ for(const c of S){const sq=new Set([...(c.sc||[]),...(c.grid||[])]);
+  JSON.stringify(c).replace(/"([a-z]+-?[a-z0-9-]*)"/g,(m,id)=>{if(HAVE.has(id))push(sq.has(id)?`photos/t/${id}.jpg`:`photos/${id}.jpg`);return m});
+  if(c.hp)push(`photos/h/${c.hp}.webp`)}
+ ['together-1','nala-51','town-2'].forEach(x=>push(`photos/h/${x}.webp`));
+ let n=0;const next=()=>{if(!q.length)return;const im=new Image();im.decoding='async';im.onload=im.onerror=()=>{n--;go()};im.src=q.shift();n++};
+ const go=()=>{while(n<5&&q.length)next()};go();
+}
 function card(c,n){
+ if(c.t==='stat'&&!c.sc&&!c.grid)return gx(c);
+ if(c.t==='nums')return gnums(c);
  const id='rp'+n;
  switch(c.t){
  case 'letter':return `<div class="card lt"><div class="ltl">${c.ls.map((k,j)=>`<img src="letter/${LT[k][0]}" alt="${LT[k][2]}" style="width:calc(${LT[k][1]}*var(--u));animation-delay:${.25+j*.55}s">`).join('')}</div><div class="swipe lts" style="animation-delay:${.6+c.ls.length*.55}s">Swipe to continue →</div></div>`;
@@ -736,19 +939,19 @@ function card(c,n){
  case 'ch':{const b=BK[c.b];return `<div class="card chb"><div class="bkz"><div class="bin" style="--c:${b.c}"></div><div class="bk3" style="--c:${b.c};--pat:${b.pat};--f:${b.f}"><div class="bbody"><div class="bpg"><span>Chapter ${b.n}</span><b>${b.t}</b><i></i><em>2026</em></div><div class="bsp"><i>${b.n}</i><b>${b.t}</b></div><div class="btp"></div><div class="bcv"><div class="bfr"><div><i>No. ${b.n}</i>${b.t}</div></div><div class="bbk"></div></div></div></div></div>${shelf(c.b)}</div>`;}
  case 'stat':{
   const n=c.v.replace(/<[^>]+>/g,'').length,big=`<div class="big${n>9?' long':n>4?' md':''}">${unit(c.v)}</div>`,sv=c.s?`<div class="s">${c.s}</div>`:'';
-  if(c.grid){const g=[];for(let j=0;j<250;j++)g.push(`<span style="--r:${((j*37)%9-4)*.9}deg;--z:${.95+((j*53)%11)/100}">${ph(c.grid[j%c.grid.length],'sq')}</span>`);return `<div class="pg-grid"><div class="gw">${g.join('')}</div></div><div class="card sct"><div class="stw"><div class="tk sm v0"><div class="k">${c.k}</div>${big}${sv}</div></div></div>`;}
-  if(c.sc){const a=c.sc.filter(x=>HAVE.has(x));let r=[];while(r.length<8)r=r.concat(a);const row=(l,d)=>`<div class="mq ${d}"><div>${l.concat(l).map((x,j)=>`<span style="--r:${[-4,3,-2,5,-3,2][j%6]}deg">${ph(x,'sq')}</span>`).join('')}</div></div>`;return `${bgdeco(c,2)}<div class="mqs">${row(r,'rt')}${row(r.slice().reverse(),'lf')}</div><div class="card sct"><div class="stw"><div class="tk sm v0"><div class="k">${c.k}</div>${big}${sv}</div></div></div>`;}
+  if(c.grid){const g=[];const gl=c.grid.filter(x=>HAVE.has(x)),N=gl.length;for(let j=0;j<250;j++)g.push(`<span style="--r:${((j*37)%9-4)*.9}deg;--z:${.95+((j*53)%11)/100}">${ph(gl[(j*7+Math.floor(j/N)*3)%N],'sq')}</span>`);return `<div class="pg-grid"><div class="gw">${g.join('')}</div></div><div class="card sct gxc g-note"><div class="gpp torn">${tape()}<div class="k">${c.k}</div><div class="gvw"><div class="gv${gvl(c.v)}">${c.v}</div>${c.v.replace(/<[^>]+>/g,'').length>5?dd('und','gu ac'):dd('circ','circ ac')}</div>${sv}</div></div>`;}
+  if(c.sc){const a=c.sc.filter(x=>HAVE.has(x));const A=a.filter((_,j)=>j%2===0),Bq=a.filter((_,j)=>j%2===1);const fill=l=>{let r=l.slice();while(r.length<8)r=r.concat(l);return r};const row=(l,d)=>`<div class="mq ${d}"><div>${l.concat(l).map((x,j)=>`<span style="--r:${[-4,3,-2,5,-3,2][j%6]}deg">${ph(x,'sq')}</span>`).join('')}</div></div>`;return `${bgdeco(c,2)}<div class="mqs">${row(fill(A),'rt')}${row(fill(Bq.length?Bq:A),'lf')}</div><div class="card sct gxc g-note"><div class="gpp torn">${tape()}<div class="k">${c.k}</div><div class="gvw"><div class="gv${gvl(c.v)}">${c.v}</div>${c.v.replace(/<[^>]+>/g,'').length>5?dd('und','gu ac'):dd('circ','circ ac')}</div>${sv}</div></div>`;}
   const v=c.vi||0,pm=v===1||v===3?PMf(...(c.pm||[])):'',art=c.art==='groc'?GROC:'',pk=c.p in BK?c.p:'far',sw=art?'':swoop(pk),dc=art?'':bgdeco(c,bgn++%3);
   if(v===1)return `${art||dc}<div class="card ctr fr"><div class="stw"><div class="tk v1"><div class="k">${c.k}</div>${big}${sv}${pm}</div></div></div>`;
   if(v===2)return `${art||sw}<div class="card ctr fr"><div class="stw"><div class="tk v2"><div class="k">${c.k}</div>${big}${sv}</div></div></div>`;
   if(v===3)return `${art||sw}<div class="card ctr fr"><div class="stw"><div class="tk v3"><div class="in"><div class="k">${c.k}</div>${big}${sv}</div>${pm}</div></div></div>`;
   return `${art||dc}<div class="card ctr fr"><div class="stw"><div class="tk v0"><div class="pic">${big}</div><div class="k">${c.k}</div>${sv}</div></div></div>`;}
  case 'menu':return `<div class="card ctr fr"><div class="stw"><div class="tk mn"><div class="mh"><span>${c.k}</span><b>${c.v}</b></div><ol>${c.items.map(r=>`<li><span>${r[0]}<small>${r[1]}</small></span><b>${r[2]}</b></li>`).join('')}</ol></div></div></div>`;
- case 'fly':return `<div class="grf" aria-hidden="true"><svg class="grs" viewBox="0 0 360 780" preserveAspectRatio="xMidYMid slice"><path class="grp" pathLength="1" d="M-14 462 C40 444 30 380 34 330 C38 268 14 214 40 160 C62 114 118 112 116 146 C114 176 72 170 82 132 C94 86 150 56 208 58 C252 60 278 76 296 92"/><g class="grpl" transform="translate(304 96) rotate(28) scale(1.35)"><path d="M-26 -14 L22 0 L-26 14 L-16 0 Z" fill="#fff"/><path d="M-26 -14 L22 0 L-16 0 Z M-16 0 L-20 10" fill="#f4efe4"/><path d="M-26 -14 L22 0 L-26 14 L-16 0 Z M22 0 L-16 0 M-16 0 L-21 9" fill="none"/></g><g class="grk"><path d="M318 150v18M309 159h18"/><path d="M28 100v12M22 106h12"/></g></svg><div class="grc"><img src="photos/fly-cut.png" alt=""><i></i><i></i></div></div><div class="card ctr flyc grfc"><div class="k">${c.k}</div><div class="grt"><div class="big long">${c.v}<small> km</small></div></div><div class="s">${c.s}</div></div>`;
- case 'list':{const hd=c.h?`<div class="k">${c.k}</div><div class="h">${c.h}</div>`:`<div class="h">${c.k}</div>`;
+ case 'fly':return `<div class="grf" aria-hidden="true"><svg class="grs" viewBox="0 0 360 780" preserveAspectRatio="xMidYMid slice"><path class="grp" pathLength="1" d="M-14 462 C40 444 30 380 34 330 C38 268 14 214 40 160 C62 114 118 112 116 146 C114 176 72 170 82 132 C94 86 150 56 208 58 C252 60 278 76 296 92"/><g class="grpl" transform="translate(304 96) rotate(28) scale(1.35)"><path d="M-26 -14 L22 0 L-26 14 L-16 0 Z" fill="#fff"/><path d="M-26 -14 L22 0 L-16 0 Z M-16 0 L-20 10" fill="#f4efe4"/><path d="M-26 -14 L22 0 L-26 14 L-16 0 Z M22 0 L-16 0 M-16 0 L-21 9" fill="none"/></g><g class="grk"><path d="M318 150v18M309 159h18"/><path d="M28 100v12M22 106h12"/></g></svg><div class="grc"><img src="photos/h/town-2.webp" alt=""><i></i><i></i></div></div><div class="card ctr flyc grfc"><div class="k">${c.k}</div><div class="grt"><div class="big long">${c.v}<small> km</small></div></div><div class="s">${c.s}</div></div>`;
+ case 'list':{const hd=(c.h?`<div class="k">${c.k}</div><div class="h">${c.h}</div>`:`<div class="h">${c.k}</div>`)+dd('und','hu ac')+(c.hp?hcut(c.hp,'hcn'):'');
   if(/made up/.test(c.k))return `<div class="card lst">${hd}${li(c.items)}</div>`;
   if(/cinema/.test(c.k))return `<div class="card lst">${hd}<div class="claps">${c.items.map((r,j)=>`<div class="clap" style="--t:${[-2,1.5,-1][j%3]}deg"><div class="cb"><i></i></div><div class="cbd"><b>${r[0]}</b><span><small>Scene</small>${j+1}</span><span><small>Date</small>${r[1]}</span></div></div>`).join('')}</div></div>`;
-  return `<div class="card lst">${hd}<ol class="slp">${c.items.map((r,j)=>`<li style="--t:${[-1.5,1.2,-1,1.6,-1.3,1][j%6]}deg"><b>${String(j+1).padStart(2,'0')}</b><span>${r[0]}${r[1]?`<small>${r[1]}</small>`:''}</span>${FLAG[r[0]]?`<i class="flg" style="--fr:${[4,-5,3][j%3]}deg">${FLAG[r[0]]}</i>`:CLIP[r[0]]?`<i class="clp">${CLIP[r[0]]}</i>`:''}</li>`).join('')}</ol></div>`;}
+  return `<div class="card lst">${hd}<ol class="slp${/learned/.test(c.k)?' lrn':''}">${c.items.map((r,j)=>`<li style="--t:${[-1.5,1.2,-1,1.6,-1.3,1][j%6]}deg"><b>${String(j+1).padStart(2,'0')}</b><span>${r[0]}${r[1]?`<small>${r[1]}</small>`:''}</span>${FLAG[r[0]]?`<i class="flg" style="--fr:${[4,-5,3][j%3]}deg">${FLAG[r[0]]}</i>`:CLIP[r[0]]?`<i class="clp">${CLIP[r[0]]}</i>`:''}</li>`).join('')}</ol></div>`;}
  case 'quiz':{const w=c.o.some(o=>o.length>8);return rib('top',yr,id)+`<div class="card top"><div class="h">${c.q}</div><div class="opts${w?' wide':''}" data-a="${c.o[0]}">${seed(c.o,n).map(o=>`<button>${o}</button>`).join('')}</div></div>`;}
  case 'photo':return `<div class="card mid ctr fr2"><div class="k">${c.k}</div>${c.v?`<div class="big long">${c.v}</div>`:''}<div class="one">${ph(c.id)}</div><div class="s">${c.s}</div></div>`;
  case 'grid':return `<div class="card gr2"><div class="k">${c.k}</div><div class="big">${c.v}</div><div class="duo">${c.items.map((r,j)=>`<figure style="--r:${[-4,3.5][j%2]}deg">${ph(r[0])}<figcaption><b>${r[1]}</b><small>${r[2]}</small></figcaption></figure>`).join('')}</div></div>`;
@@ -838,6 +1041,7 @@ addEventListener('keydown',e=>{
  if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)});
 document.fonts&&document.fonts.ready.then(flow);
 show(0);
+setTimeout(preload,400);
 }
 </script>
 </body>
